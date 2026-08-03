@@ -44,6 +44,7 @@
 
 <p align="left">
   <a href="mailto:yasminebounasla@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Discord-yasminebounasla-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </p>
 
 ### 📊 GitHub Stats
