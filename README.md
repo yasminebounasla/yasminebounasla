@@ -11,7 +11,7 @@
 ### 🚀 About Me
 
 - 🎓 Licence in Software Engineering & Information Systems
-- 🔭 Currently pursuing a Master's in Multimedia, Image & Vision (Computer Vision & AI)
+- 🔭 Currently pursuing a Master's in Computer Vision & AI Engineering
 - 🧠 Built and shipped AI-driven development projects
 - 💬 full-stack development, React, Express and computer vision**
 
