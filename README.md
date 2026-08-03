@@ -11,9 +11,9 @@
 ### 🚀 About Me
 
 - 🎓 Licence in Software Engineering & Information Systems
-- 🔭 Currently pursuing a Master's in Computer Vision & AI Engineering
+- 🔭 Currently pursuing a Master's in Multimedia, Image & Vision (Computer Vision & AI)
 - 🧠 Built and shipped AI-driven development projects
-- 💬 full-stack development, React, Express and computer vision
+- 💬 Ask me about **full-stack development, React, Express or computer vision**
 
 ### 🛠️ Tech Stack
 
@@ -51,12 +51,6 @@
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=yasminebounasla&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=yasminebounasla&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yasminebounasla&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
 </p>
 
 ---
