@@ -13,7 +13,7 @@
 - 🎓 Licence in Software Engineering & Information Systems
 - 🔭 Currently pursuing a Master's in Visual Computing & AI Engineering
 - 🧠 Built and shipped AI-driven development projects
-- 💬 Ask me about **full-stack development, React, Express or computer vision**
+- 💬 Ask me about **full-stack development, React, Express, computer vision and AI**
 
 ### 🛠️ Tech Stack
 
